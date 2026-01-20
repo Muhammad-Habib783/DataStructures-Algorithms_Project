@@ -7,8 +7,7 @@
  *                 record management, fee tracking, undo operations, and convocation nomination.   *
  *                                                                                                 *
  * Developed By  : Muhammad Habib (SAP ID: 62669)                                                  * 
- *                 Awais Nasir   (SAP ID: 67373)                                                   *
- *                 Abu Huraira   (SAP ID: 63581)                                                   *
+ *                                                                                                 *
  *                                                                                                 *
  * Purpose       : Created as an academic project to demonstrate practical applications of         *
  *                 core data structures and algorithms in managing real-world student records.     *
